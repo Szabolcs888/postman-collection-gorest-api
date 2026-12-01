@@ -1,4 +1,4 @@
-# Go REST API Test Collection
+# Gorest API Test Collection
 
 <br>
 
